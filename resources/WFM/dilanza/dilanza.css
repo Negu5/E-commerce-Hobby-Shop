@@ -1,0 +1,68 @@
+.container8 {
+  position: relative;
+}
+
+.mySlides8 {
+  display: none;
+}
+
+.prev8,
+.next8 {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  width: auto;
+  padding: 16px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.next8 {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev8:hover,
+.next8:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.numbertext8 {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+.caption-container8 {
+  text-align: center;
+  background-color: #222;
+  padding: 2px 16px;
+  color: white;
+}
+
+.row8:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.column8 {
+  float: left;
+  width: 16.66%;
+}
+
+.demo8 {
+  opacity: 0.6;
+}
+
+.active8,
+.demo8:hover {
+  opacity: 1;
+}
